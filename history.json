@@ -680,6 +680,36 @@
       "source": "Odczyt publicznego HTML Vexa przez HTTP GET bez logowania i bez odświeżania raportu; Leandro Daniels z wiersza imiennego; Total companies.",
       "source_url": "https://vexa.e-sim.org/stockCompany.html?id=45",
       "report_refresh_confirmed": false
+    },
+    {
+      "date": "2026-12-08",
+      "observed_at": "2026-12-08T17:54:27Z",
+      "value_gold": 17475.23,
+      "shares": 3840,
+      "leandro_shares": 2818,
+      "leandro_percent_reported": 73.39,
+      "factories": 38,
+      "shareholders": 13,
+      "reported_book_value_per_share_gold": 4.55,
+      "status": "confirmed",
+      "source": "Odczyt publicznego HTML Vexa przez HTTP GET bez logowania i bez odświeżania raportu; Leandro Daniels z wiersza imiennego; Total companies.",
+      "source_url": "https://vexa.e-sim.org/stockCompany.html?id=45",
+      "report_refresh_confirmed": false
+    },
+    {
+      "date": "2026-12-13",
+      "observed_at": "2026-12-13T11:27:24Z",
+      "value_gold": 18949.90,
+      "shares": 3910,
+      "leandro_shares": 3427,
+      "leandro_percent_reported": 87.65,
+      "factories": 47,
+      "shareholders": 14,
+      "reported_book_value_per_share_gold": 4.85,
+      "status": "confirmed",
+      "source": "Odczyt publicznego HTML Vexa przez HTTP GET bez logowania i bez odświeżania raportu; Leandro Daniels z wiersza imiennego; Total companies.",
+      "source_url": "https://vexa.e-sim.org/stockCompany.html?id=45",
+      "report_refresh_confirmed": false
     }
   ],
   "events": [

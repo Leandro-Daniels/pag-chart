@@ -8,15 +8,15 @@
 
 [Interaktywny wykres](pag-growth.html) · [Eksport HTML](pag-chart.html) · [Historia danych](history.json) · [Spółka w Vexa](https://vexa.e-sim.org/stockCompany.html?id=45)
 
-Ostatni odczyt widocznej strony Vexa: **6 grudnia 2026, 04:31 czasu polskiego** — wyświetlana szacowana wartość **15 546,67 Gold**, **3 810 akcji**, **13 udziałowców** i **34 firmy**. Leandro Daniels ma **2 788 akcji (73,18%)**. Wyświetlana wartość aktywów na akcję: **4,08 Gold**. Odczyt wykonano bez odświeżania raportu.
+Ostatni odczyt widocznej strony Vexa: **13 grudnia 2026, 12:27 czasu polskiego** — wyświetlana szacowana wartość **18 949,90 Gold**, **3 910 akcji**, **14 udziałowców** i **47 firm**. Leandro Daniels ma **3 427 akcji (87,65%)**. Wyświetlana wartość aktywów na akcję: **4,85 Gold**. Odczyt wykonano bez odświeżania raportu.
 
-Względem odczytu z 29 listopada o 03:12: wartość wzrosła o **3 889,43 Gold (+33,37%)**. Przybyło **530 akcji**, w tym **231 akcji Leandro**, oraz **8 firm**; liczba udziałowców zmniejszyła się o 1. Jego udział zmniejszył się z 77,96% do **73,18%**.
+Względem odczytu z 8 grudnia o 18:54: wartość wzrosła o **1 474,67 Gold (+8,44%)**. Przybyło **70 akcji**, w tym **609 akcji Leandro**; liczba udziałowców wzrosła o 1, a liczba firm o **9**. Jego udział wzrósł z 73,39% do **87,65%**.
 
-Historia zachowuje **45 pomiarów** do 6 grudnia, w tym dwa odczyty z 27 listopada, dwa odczyty z 25 listopada i trzy odczyty z 15 listopada. Logi Vexa potwierdzają **1 195 Gold w ośmiu wypłatach**: 200 Gold (13 października), 275 Gold w czterech przelewach (30 października), 500 Gold w dwóch przelewach (13–14 listopada) oraz **220 Gold 26 listopada**. Statut określa plan dwutygodniowy, nie gwarantowaną regularność.
+Historia zachowuje **47 pomiarów** do 13 grudnia, w tym dwa odczyty z 27 listopada, dwa odczyty z 25 listopada i trzy odczyty z 15 listopada. Logi Vexa potwierdzają **1 195 Gold w ośmiu wypłatach**: 200 Gold (13 października), 275 Gold w czterech przelewach (30 października), 500 Gold w dwóch przelewach (13–14 listopada) oraz **220 Gold 26 listopada**. Statut określa plan dwutygodniowy, nie gwarantowaną regularność.
 
-The chart now shows **TOTAL DIVIDENDS PAID: 1,195 GOLD**, **DIVIDENDS PER CURRENTLY ISSUED SHARE: 0.3136 GOLD / SHARE**, and **CUMULATIVE RETURN ON 5 GOLD ISSUE PRICE: 6.27%**. The calculation is 0.3136 Gold in recorded dividends per currently issued share ÷ 5 Gold issue price. It is a distribution metric for a share bought at the original 5 Gold issue price, not a market price, future yield or individual shareholder return.
+The chart now shows **TOTAL DIVIDENDS PAID: 1,195 GOLD**, **DIVIDENDS PER CURRENTLY ISSUED SHARE: 0.3056 GOLD / SHARE**, and **CUMULATIVE RETURN ON 5 GOLD ISSUE PRICE: 6.11%**. The calculation is 0.3056 Gold in recorded dividends per currently issued share ÷ 5 Gold issue price. It is a distribution metric for a share bought at the original 5 Gold issue price, not a market price, future yield or individual shareholder return.
 
-Najnowsze **15 546,67 Gold wartości aktywów + 1 195 Gold wcześniej wypłaconych dywidend = 16 741,67 Gold** to miara skumulowana do porównania. Nie oznacza aktywów pozostających w spółce, zysku PAG ani stopy zwrotu akcjonariusza. Wycena aktywów obejmuje zmiany kapitału i cen.
+Najnowsze **18 949,90 Gold wartości aktywów + 1 195 Gold wcześniej wypłaconych dywidend = 20 144,90 Gold** to miara skumulowana do porównania. Nie oznacza aktywów pozostających w spółce, zysku PAG ani stopy zwrotu akcjonariusza. Wycena aktywów obejmuje zmiany kapitału i cen.
 
 ## Źródła i statusy
 
